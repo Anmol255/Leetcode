@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Anmol255/Leetcode/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/Anmol255/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Anmol255/Leetcode/tree/master/0283-move-zeroes) |
+| [1920-build-array-from-permutation](https://github.com/Anmol255/Leetcode/tree/master/1920-build-array-from-permutation) |
 ## Trie
 |  |
 | ------- |
@@ -67,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Anmol255/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Anmol255/Leetcode/tree/master/0035-search-insert-position) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/Anmol255/Leetcode/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
