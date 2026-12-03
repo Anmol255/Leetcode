@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Anmol255/Leetcode/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Anmol255/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Anmol255/Leetcode/tree/master/0035-search-insert-position) |
+| [0088-merge-sorted-array](https://github.com/Anmol255/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/Anmol255/Leetcode/tree/master/0283-move-zeroes) |
 ## Trie
 |  |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Anmol255/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Anmol255/Leetcode/tree/master/0016-3sum-closest) |
+| [0088-merge-sorted-array](https://github.com/Anmol255/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Anmol255/Leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Anmol255/Leetcode/tree/master/0283-move-zeroes) |
 ## Sorting
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/Anmol255/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Anmol255/Leetcode/tree/master/0016-3sum-closest) |
+| [0088-merge-sorted-array](https://github.com/Anmol255/Leetcode/tree/master/0088-merge-sorted-array) |
 ## Backtracking
 |  |
 | ------- |
