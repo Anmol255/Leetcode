@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Anmol255/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Anmol255/Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Anmol255/Leetcode/tree/master/0016-3sum-closest) |
+| [0035-search-insert-position](https://github.com/Anmol255/Leetcode/tree/master/0035-search-insert-position) |
 | [0283-move-zeroes](https://github.com/Anmol255/Leetcode/tree/master/0283-move-zeroes) |
 ## Trie
 |  |
@@ -57,4 +58,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Anmol255/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/Anmol255/Leetcode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
